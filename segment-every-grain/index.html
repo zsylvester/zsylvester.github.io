@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>Segment Every Grain: apps for Mac, iPhone and iPad | Zoltán Sylvester</title>
+<meta name="keywords" content="">
+<meta name="description" content="User guide for the Segment Every Grain apps, which outline and measure every grain in a photo">
+<meta name="author" content="Zoltán Sylvester">
+<link rel="canonical" href="https://zsylvester.github.io/segment-every-grain/">
+<link crossorigin="anonymous" href="https://zsylvester.github.io/assets/css/stylesheet.f74c9efcb192313e06a45d8afd79aff95600db65e6455e9d17f0349faf066450.css" integrity="sha256-90ye/LGSMT4GpF2K/Xmv&#43;VYA22XmRV6dF/A0n68GZFA=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://zsylvester.github.io/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://zsylvester.github.io/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://zsylvester.github.io/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://zsylvester.github.io/apple-touch-icon.png">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="https://zsylvester.github.io/segment-every-grain/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript><meta property="og:url" content="https://zsylvester.github.io/segment-every-grain/">
+  <meta property="og:site_name" content="Zoltán Sylvester">
+  <meta property="og:title" content="Segment Every Grain: apps for Mac, iPhone and iPad">
+  <meta property="og:description" content="User guide for the Segment Every Grain apps, which outline and measure every grain in a photo">
+  <meta property="og:locale" content="en-us">
+  <meta property="og:type" content="article">
+    <meta property="article:published_time" content="2026-12-02T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-12-02T00:00:00+00:00">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Segment Every Grain: apps for Mac, iPhone and iPad">
+<meta name="twitter:description" content="User guide for the Segment Every Grain apps, which outline and measure every grain in a photo">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Segment Every Grain: apps for Mac, iPhone and iPad",
+      "item": "https://zsylvester.github.io/segment-every-grain/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Segment Every Grain: apps for Mac, iPhone and iPad",
+  "name": "Segment Every Grain: apps for Mac, iPhone and iPad",
+  "description": "User guide for the Segment Every Grain apps, which outline and measure every grain in a photo",
+  "keywords": [
+    
+  ],
+  "articleBody": "\nSegment Every Grain finds every grain in a photo of sand, gravel or a thin section, lets you correct the result by hand, and reports the grain size distribution. It is the app version of the segmenteverygrain Python package (paper), for people who would rather not use Python: the same two neural networks, a U-Net and the Segment Anything Model (SAM 2.1), run directly on your Mac, iPhone or iPad.\nEverything is computed on your device. Photos, grains and measurements are not sent anywhere; see the privacy policy.\nThe apps are coming to the App Store soon. This page will link to them when they are available.\nRequirements: a Mac with Apple silicon and macOS 14 or later, or an iPhone or iPad with iOS 17 or later.\nQuick start Open a photo. On the Mac, choose File ▸ Open Image (⌘O) or drag a photo onto the window. On iPhone and iPad, tap the photo button at the top left and pick Photo Library, Take Photo or Choose File. To try the app first, use the sample image. Press Segment. The app outlines every grain it finds. The sample image takes well under a minute; larger photos take longer. Correct the result. Click or tap a gap to add a missing grain; select wrong grains and delete or merge them. Set the scale from something of known length in the photo, such as a ruler or scale card. Read the grain sizes in the Grain Sizes panel, and export them as a table. Save the grains so that you can come back to them later. The iPhone app with the sample image segmented and the scale set\nTaking good photos Photograph the grains from straight above, in even light, and in sharp focus. Hard shadows and motion blur are read as grain boundaries. Put a ruler or scale card in the picture. Without a scale, sizes are reported in pixels. Grains that are only a few pixels across are usually missed. Move closer, or on iPhone and iPad use the Detailed setting. Grains cut off by the edge of the photo look smaller than they are. They can be left out of the statistics (see Grain sizes). Correcting the grains The automatic result is usually good but rarely perfect. All changes can be undone, one step at a time.\nTo do this Mac iPhone and iPad Add a missing grain Click the grain Tap the grain Select a grain Click it; click more grains to add them Tap it; tap more grains to add them Delete the selected grains D or ⌫ Delete Merge the selected grains into one M Merge Clear the selection Esc Deselect Undo ⌘Z Undo button Hide or show the outlines H Eye menu ▸ Grains Show centroids and axes A Eye menu ▸ Centroids and Axes Zoom ⌘+, ⌘−, ⌘0 to fit, or pinch Pinch; the arrows button fits the image Only grains that touch can be merged. On the Mac, a right-click on a grain offers the same commands.\nGrains that one click does not get right When a single click outlines too much or too little, describe the grain with several points:\nMac: hold Option and click two or more points on the grain. Option-right-click places a point on something that should be left out, such as a neighboring grain. A preview of the outline follows the points. Release Option or press Return to create the grain; Esc discards the points. iPhone and iPad: press and hold on the grain to place the first point, then tap to add more. Switch between On grain and Leave out for the next point, and tap Create Grain when the outline is right. Setting the scale Choose Set Scale (the ruler button), then click or tap the two ends of something whose length you know. Enter that length and its unit (µm, mm, cm or m). The scale appears as a bar on the image, and all sizes are then reported in millimeters. It can be changed or removed in the Grain Sizes panel.\nGrain sizes The Grain Sizes panel (⌘I on the Mac; Sizes on iPhone and iPad) shows:\na histogram and a cumulative curve of the major and minor axis lengths, on a logarithmic size axis with the names of the grain size classes; the D16, D50 and D84 percentiles of both axes. Two options change what is counted:\nWeight by grain area weights each grain by its area, which is closer to sieving and pebble counts. Turn it off for a plain count of grains. Leave out grains on the image edge removes the grains that are cut off by the edge of the photo. They stay on the image, dimmed, but are not counted or exported. Export CSV (⌘E on the Mac) saves one row per counted grain: area, major and minor axis lengths, perimeter, orientation, position and mean color. With a scale set, lengths are in meters and areas in square meters, as in the Python package; without one they are in pixels.\nSorting grains into clusters Clusters (⌘K on the Mac) sorts the grains into groups that look alike, for example by color and texture. It is a quick way to separate rock types, and to find outlines that are not grains at all.\nChoose the number of clusters at the top; the grains are sorted again. Rename a cluster after the kind of grain in it. The names go into saved grain files, the exported table and the montage. Select grains in the cluster view or on the image, and move them to another cluster or to a new one. Grains added after clustering can be put into the cluster they resemble most with Add to Clusters. The Options menu sets the order within a cluster and the size of the pictures, colors the grains on the image by cluster, and exports a montage of all grains arranged by cluster. Saving your work Save Grains (⌘S on the Mac; Grain Files ▸ Save Grains on iPhone and iPad) writes the outlines of all grains, with their clusters, to a GeoJSON file. To continue later, open the same photo and then Open Grains. The file can also be read with load_grains in the Python package.\nThe apps warn you before you open another image, and on the Mac before you quit, if the grains have changed since they were last saved. An iPhone or iPad cannot ask when an app is closed from the app switcher, so save before you leave the app.\nOn iPhone and iPad:\nFiles are handed to the share sheet, from where they can be saved to Files, sent by AirDrop or mailed. A photo taken in the app exists nowhere else, so it is shared together with its grain file. This can be switched off with Grain Files ▸ Save Camera Photo with Grains. The photo button offers two working sizes: Standard (up to 2000 pixels on the long side) and Detailed (up to 4000 pixels, slower). Larger photos are scaled down to that size, and the grain file fits the scaled photo. Teaching the model your own grains (Mac) If the app keeps missing grains of a certain kind, the U-Net can be trained further on your own images. This is available in the Mac app only.\nSegment an image and correct it until every grain is outlined. Anything left out is taught as background. Choose Model ▸ Save Training Data and pick a folder. The image and a mask of its grains are saved there. A few images are enough to start. Choose Model ▸ Fine-Tune Model, pick the folder, name the model and start the training. It can be stopped at any time; what has been learned so far is kept. When the training ends, the app shows how the model did before and after on patches it never trained on. Keep the model and use it, keep it without using it, or discard it. Fine-tuned models are listed in the Model menu, where you can switch between them and the built-in model at any time.\nDifferences between the apps The Mac app works on images at full size and uses the largest SAM 2.1 model. The iPhone and iPad app scales photos down and uses a smaller SAM 2.1 model, to fit the memory of a phone. The two give very similar, but not identical, grains. Fine-tuning is available on the Mac only. Support Questions, problems and suggestions are welcome at zoltan.sylvester@beg.utexas.edu. If something goes wrong with a particular photo, attaching the photo helps a lot.\nAcknowledgments The apps are built on the segmenteverygrain package and contain the Segment Anything Model 2.1 of Meta Platforms, Inc.; both are used under the Apache License 2.0. If you use the apps in published work, please cite:\nSylvester, Z., Stockli, D. F., Howes, N., Roberts, K., Malkowski, M. A., Poros, Z., Martindale, R. C., and Bai, W., 2025, Segmenteverygrain: A Python module for segmentation of grains in images: Journal of Open Source Software, v. 10, p. 7953.\n",
+  "wordCount" : "1514",
+  "inLanguage": "en",
+  "datePublished": "2026-12-02T00:00:00Z",
+  "dateModified": "2026-12-02T00:00:00Z",
+  "author":{
+    "@type": "Person",
+    "name": "Zoltán Sylvester"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://zsylvester.github.io/segment-every-grain/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zoltán Sylvester",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://zsylvester.github.io/favicon.ico"
+    }
+  }
+}
+</script>
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.css" integrity="sha384-wcIxkf4k558AjM3Yz3BBFQUbk/zgIYC2R0QpeeYb+TwlBVMrlgLqwRjRtGZiK7ww" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/katex.min.js" integrity="sha384-hIoBPJpTUs74ddyc4bFZSM1TVlQDA60VBbJS0oA934VSz82sBx1X7kSx2ATBDIyd" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.10/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"
+  onload="renderMathInElement(document.body);"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false},
+            {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+            {left: "\\begin{equation*}", right: "\\end{equation*}", display: true},
+            {left: "\\begin{align}", right: "\\end{align}", display: true},
+            {left: "\\begin{align*}", right: "\\end{align*}", display: true},
+            {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+            {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+            {left: "\\begin{CD}", right: "\\end{CD}", display: true},
+          ],
+          throwOnError : false
+        });
+    });
+</script>
+ 
+
+
+</head>
+
+<body class="" id="top">
+
+<header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="https://zsylvester.github.io/" accesskey="h" title="Zoltán Sylvester">
+                <img src="https://zsylvester.github.io/favicon.ico" alt="" aria-label="logo"
+                    height="18"
+                    width="18">Zoltán Sylvester</a>
+            <div class="logo-switches">
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="https://zsylvester.github.io/research/" title="Research">
+                    <span>Research</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://zsylvester.github.io/papers/" title="Publications">
+                    <span>Publications</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://zsylvester.github.io/presentations/" title="Presentations">
+                    <span>Presentations</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://zsylvester.github.io/post/" title="Blog">
+                    <span>Blog</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://zsylvester.github.io/art/" title="Art">
+                    <span>Art</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+    <main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      Segment Every Grain: apps for Mac, iPhone and iPad
+    </h1>
+  </header> <div class="toc">
+    <details  open>
+        <summary accesskey="c">
+            <span class="details">Table of Contents</span>
+        </summary>
+
+        <div class="inner"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#quick-start">Quick start</a></li>
+    <li><a href="#taking-good-photos">Taking good photos</a></li>
+    <li><a href="#correcting-the-grains">Correcting the grains</a></li>
+    <li><a href="#setting-the-scale">Setting the scale</a></li>
+    <li><a href="#grain-sizes">Grain sizes</a></li>
+    <li><a href="#sorting-grains-into-clusters">Sorting grains into clusters</a></li>
+    <li><a href="#saving-your-work">Saving your work</a></li>
+    <li><a href="#teaching-the-model-your-own-grains-mac">Teaching the model your own grains (Mac)</a></li>
+    <li><a href="#differences-between-the-apps">Differences between the apps</a></li>
+    <li><a href="#support">Support</a></li>
+    <li><a href="#acknowledgments">Acknowledgments</a></li>
+  </ul>
+</nav>
+        </div>
+    </details>
+</div>
+
+  <div class="post-content"><p><img alt="The Mac app with the grains of the sample image colored by cluster and the grain size panel open" loading="lazy" src="https://zsylvester.github.io/img/segment-every-grain/mac_main.jpg"></p>
+<p><em>Segment Every Grain</em> finds every grain in a photo of sand, gravel or a thin section, lets you correct the result by hand, and reports the grain size distribution. It is the app version of the <a href="https://github.com/zsylvester/segmenteverygrain" target="_blank">segmenteverygrain</a> Python package (<a href="https://zsylvester.github.io/papers/segmenteverygrain/">paper</a>), for people who would rather not use Python: the same two neural networks, a U-Net and the Segment Anything Model (SAM 2.1), run directly on your Mac, iPhone or iPad.</p>
+<p>Everything is computed on your device. Photos, grains and measurements are not sent anywhere; see the <a href="https://zsylvester.github.io/segment-every-grain/privacy/">privacy policy</a>.</p>
+<p><strong>The apps are coming to the App Store soon.</strong> This page will link to them when they are available.</p>
+<p><strong>Requirements:</strong> a Mac with Apple silicon and macOS 14 or later, or an iPhone or iPad with iOS 17 or later.</p>
+<h2 id="quick-start">Quick start</h2>
+<ol>
+<li><strong>Open a photo.</strong> On the Mac, choose <em>File ▸ Open Image</em> (⌘O) or drag a photo onto the window. On iPhone and iPad, tap the photo button at the top left and pick <em>Photo Library</em>, <em>Take Photo</em> or <em>Choose File</em>. To try the app first, use the sample image.</li>
+<li><strong>Press Segment.</strong> The app outlines every grain it finds. The sample image takes well under a minute; larger photos take longer.</li>
+<li><strong>Correct the result.</strong> Click or tap a gap to add a missing grain; select wrong grains and delete or merge them.</li>
+<li><strong>Set the scale</strong> from something of known length in the photo, such as a ruler or scale card.</li>
+<li><strong>Read the grain sizes</strong> in the <em>Grain Sizes</em> panel, and export them as a table.</li>
+<li><strong>Save the grains</strong> so that you can come back to them later.</li>
+</ol>
+<img src="https://zsylvester.github.io/img/segment-every-grain/iphone_main.jpg" alt="The iPhone app with the grains of the sample image outlined and a 10 cm scale bar" width="300">
+<p><em>The iPhone app with the sample image segmented and the scale set</em></p>
+<h2 id="taking-good-photos">Taking good photos</h2>
+<ul>
+<li>Photograph the grains from straight above, in even light, and in sharp focus. Hard shadows and motion blur are read as grain boundaries.</li>
+<li>Put a ruler or scale card in the picture. Without a scale, sizes are reported in pixels.</li>
+<li>Grains that are only a few pixels across are usually missed. Move closer, or on iPhone and iPad use the <em>Detailed</em> setting.</li>
+<li>Grains cut off by the edge of the photo look smaller than they are. They can be left out of the statistics (see <a href="#grain-sizes">Grain sizes</a>).</li>
+</ul>
+<h2 id="correcting-the-grains">Correcting the grains</h2>
+<p>The automatic result is usually good but rarely perfect. All changes can be undone, one step at a time.</p>
+<table>
+  <thead>
+      <tr>
+          <th>To do this</th>
+          <th>Mac</th>
+          <th>iPhone and iPad</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Add a missing grain</td>
+          <td>Click the grain</td>
+          <td>Tap the grain</td>
+      </tr>
+      <tr>
+          <td>Select a grain</td>
+          <td>Click it; click more grains to add them</td>
+          <td>Tap it; tap more grains to add them</td>
+      </tr>
+      <tr>
+          <td>Delete the selected grains</td>
+          <td><strong>D</strong> or <strong>⌫</strong></td>
+          <td><em>Delete</em></td>
+      </tr>
+      <tr>
+          <td>Merge the selected grains into one</td>
+          <td><strong>M</strong></td>
+          <td><em>Merge</em></td>
+      </tr>
+      <tr>
+          <td>Clear the selection</td>
+          <td><strong>Esc</strong></td>
+          <td><em>Deselect</em></td>
+      </tr>
+      <tr>
+          <td>Undo</td>
+          <td><strong>⌘Z</strong></td>
+          <td>Undo button</td>
+      </tr>
+      <tr>
+          <td>Hide or show the outlines</td>
+          <td><strong>H</strong></td>
+          <td>Eye menu ▸ <em>Grains</em></td>
+      </tr>
+      <tr>
+          <td>Show centroids and axes</td>
+          <td><strong>A</strong></td>
+          <td>Eye menu ▸ <em>Centroids and Axes</em></td>
+      </tr>
+      <tr>
+          <td>Zoom</td>
+          <td><strong>⌘+</strong>, <strong>⌘−</strong>, <strong>⌘0</strong> to fit, or pinch</td>
+          <td>Pinch; the arrows button fits the image</td>
+      </tr>
+  </tbody>
+</table>
+<p>Only grains that touch can be merged. On the Mac, a right-click on a grain offers the same commands.</p>
+<h3 id="grains-that-one-click-does-not-get-right">Grains that one click does not get right</h3>
+<p>When a single click outlines too much or too little, describe the grain with several points:</p>
+<ul>
+<li><strong>Mac:</strong> hold <strong>Option</strong> and click two or more points on the grain. Option-right-click places a point on something that should be <em>left out</em>, such as a neighboring grain. A preview of the outline follows the points. Release Option or press <strong>Return</strong> to create the grain; <strong>Esc</strong> discards the points.</li>
+<li><strong>iPhone and iPad:</strong> press and hold on the grain to place the first point, then tap to add more. Switch between <em>On grain</em> and <em>Leave out</em> for the next point, and tap <em>Create Grain</em> when the outline is right.</li>
+</ul>
+<h2 id="setting-the-scale">Setting the scale</h2>
+<p>Choose <em>Set Scale</em> (the ruler button), then click or tap the two ends of something whose length you know. Enter that length and its unit (µm, mm, cm or m). The scale appears as a bar on the image, and all sizes are then reported in millimeters. It can be changed or removed in the <em>Grain Sizes</em> panel.</p>
+<h2 id="grain-sizes">Grain sizes</h2>
+<p>The <em>Grain Sizes</em> panel (⌘I on the Mac; <em>Sizes</em> on iPhone and iPad) shows:</p>
+<ul>
+<li>a histogram and a cumulative curve of the major and minor axis lengths, on a logarithmic size axis with the names of the grain size classes;</li>
+<li>the D16, D50 and D84 percentiles of both axes.</li>
+</ul>
+<p>Two options change what is counted:</p>
+<ul>
+<li><strong>Weight by grain area</strong> weights each grain by its area, which is closer to sieving and pebble counts. Turn it off for a plain count of grains.</li>
+<li><strong>Leave out grains on the image edge</strong> removes the grains that are cut off by the edge of the photo. They stay on the image, dimmed, but are not counted or exported.</li>
+</ul>
+<p><strong>Export CSV</strong> (⌘E on the Mac) saves one row per counted grain: area, major and minor axis lengths, perimeter, orientation, position and mean color. With a scale set, lengths are in meters and areas in square meters, as in the Python package; without one they are in pixels.</p>
+<h2 id="sorting-grains-into-clusters">Sorting grains into clusters</h2>
+<p><img alt="The cluster window, with the grains of the sample image sorted into groups that look alike" loading="lazy" src="https://zsylvester.github.io/img/segment-every-grain/mac_clusters.jpg"></p>
+<p><em>Clusters</em> (⌘K on the Mac) sorts the grains into groups that look alike, for example by color and texture. It is a quick way to separate rock types, and to find outlines that are not grains at all.</p>
+<ul>
+<li>Choose the number of clusters at the top; the grains are sorted again.</li>
+<li>Rename a cluster after the kind of grain in it. The names go into saved grain files, the exported table and the montage.</li>
+<li>Select grains in the cluster view or on the image, and move them to another cluster or to a new one.</li>
+<li>Grains added after clustering can be put into the cluster they resemble most with <em>Add to Clusters</em>.</li>
+<li>The <em>Options</em> menu sets the order within a cluster and the size of the pictures, colors the grains on the image by cluster, and exports a montage of all grains arranged by cluster.</li>
+</ul>
+<h2 id="saving-your-work">Saving your work</h2>
+<p><strong>Save Grains</strong> (⌘S on the Mac; <em>Grain Files ▸ Save Grains</em> on iPhone and iPad) writes the outlines of all grains, with their clusters, to a GeoJSON file. To continue later, open the same photo and then <em>Open Grains</em>. The file can also be read with <code>load_grains</code> in the Python package.</p>
+<p>The apps warn you before you open another image, and on the Mac before you quit, if the grains have changed since they were last saved. An iPhone or iPad cannot ask when an app is closed from the app switcher, so save before you leave the app.</p>
+<p>On iPhone and iPad:</p>
+<ul>
+<li>Files are handed to the share sheet, from where they can be saved to <em>Files</em>, sent by AirDrop or mailed.</li>
+<li>A photo taken in the app exists nowhere else, so it is shared together with its grain file. This can be switched off with <em>Grain Files ▸ Save Camera Photo with Grains</em>.</li>
+<li>The photo button offers two working sizes: <em>Standard</em> (up to 2000 pixels on the long side) and <em>Detailed</em> (up to 4000 pixels, slower). Larger photos are scaled down to that size, and the grain file fits the scaled photo.</li>
+</ul>
+<h2 id="teaching-the-model-your-own-grains-mac">Teaching the model your own grains (Mac)</h2>
+<p>If the app keeps missing grains of a certain kind, the U-Net can be trained further on your own images. This is available in the Mac app only.</p>
+<ol>
+<li>Segment an image and correct it until <strong>every</strong> grain is outlined. Anything left out is taught as background.</li>
+<li>Choose <em>Model ▸ Save Training Data</em> and pick a folder. The image and a mask of its grains are saved there. A few images are enough to start.</li>
+<li>Choose <em>Model ▸ Fine-Tune Model</em>, pick the folder, name the model and start the training. It can be stopped at any time; what has been learned so far is kept.</li>
+<li>When the training ends, the app shows how the model did before and after on patches it never trained on. Keep the model and use it, keep it without using it, or discard it.</li>
+</ol>
+<p>Fine-tuned models are listed in the <em>Model</em> menu, where you can switch between them and the built-in model at any time.</p>
+<h2 id="differences-between-the-apps">Differences between the apps</h2>
+<ul>
+<li>The Mac app works on images at full size and uses the largest SAM 2.1 model. The iPhone and iPad app scales photos down and uses a smaller SAM 2.1 model, to fit the memory of a phone. The two give very similar, but not identical, grains.</li>
+<li>Fine-tuning is available on the Mac only.</li>
+</ul>
+<h2 id="support">Support</h2>
+<p>Questions, problems and suggestions are welcome at <a href="mailto:zoltan.sylvester@beg.utexas.edu">zoltan.sylvester@beg.utexas.edu</a>. If something goes wrong with a particular photo, attaching the photo helps a lot.</p>
+<h2 id="acknowledgments">Acknowledgments</h2>
+<p>The apps are built on the <a href="https://github.com/zsylvester/segmenteverygrain" target="_blank">segmenteverygrain</a> package and contain the Segment Anything Model 2.1 of Meta Platforms, Inc.; both are used under the Apache License 2.0. If you use the apps in published work, please cite:</p>
+<p>Sylvester, Z., Stockli, D. F., Howes, N., Roberts, K., Malkowski, M. A., Poros, Z., Martindale, R. C., and Bai, W., 2025, <a href="https://zsylvester.github.io/papers/segmenteverygrain/">Segmenteverygrain: A Python module for segmentation of grains in images</a>: <em>Journal of Open Source Software</em>, v. 10, p. 7953.</p>
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+    <span>&copy; 2026 Zoltán Sylvester</span> ·     
+    <span>
+    Powered by 
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">hugo</a>, <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">papermod</a>, &amp;
+        <a href="https://github.com/pmichaillat/hugo-website/" rel="noopener" target="_blank">hugo-website</a>.
+    </span>
+</footer>
+
+<script>
+    let menu = document.getElementById('menu')
+    if (menu) {
+        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = 'copy';
+
+        function copyingDone() {
+            copybutton.innerHTML = 'copied!';
+            setTimeout(() => {
+                copybutton.innerHTML = 'copy';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+</body>
+</html>
