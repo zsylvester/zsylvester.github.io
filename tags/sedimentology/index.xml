@@ -10,16 +10,16 @@
     <atom:link href="https://zsylvester.github.io/tags/sedimentology/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>The strange ordinariness of high-frequency signal preservation in the stratigraphic record</title>
-      <link>https://zsylvester.github.io/presentations/strange_ordinariness_gsa_2026/</link>
+      <link>https://zsylvester.github.io/talks/strange_ordinariness_gsa_2026/</link>
       <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>https://zsylvester.github.io/presentations/strange_ordinariness_gsa_2026/</guid>
+      <guid>https://zsylvester.github.io/talks/strange_ordinariness_gsa_2026/</guid>
       <description>The stratigraphic record is famously fragmentary, but it is also full of short, relatively complete fragments — laminated siltstones, eolian cross sets, point bars — that record ordinary events at seasonal to annual resolution.</description>
     </item>
     <item>
       <title>Accreting, fast and slow: Geometry, kinematics and sediment load of fluvial channels</title>
-      <link>https://zsylvester.github.io/presentations/rivers_beg_seminar_2026/</link>
+      <link>https://zsylvester.github.io/talks/rivers_beg_seminar_2026/</link>
       <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://zsylvester.github.io/presentations/rivers_beg_seminar_2026/</guid>
+      <guid>https://zsylvester.github.io/talks/rivers_beg_seminar_2026/</guid>
       <description>We developed &amp;lsquo;rivabar&amp;rsquo;, a graph-based Python tool that automatically extracts river centerlines and banklines from time-lapse satellite imagery, and use it to investigate how sediment load drives channel migration patterns and stratigraphic complexity in single-thread and multi-thread rivers.</description>
     </item>
     <item>
@@ -66,9 +66,9 @@
     </item>
     <item>
       <title>Stratigraphic correlation: Old concepts inform new approaches</title>
-      <link>https://zsylvester.github.io/presentations/beg_chronostratigraphy_2022/</link>
+      <link>https://zsylvester.github.io/talks/beg_chronostratigraphy_2022/</link>
       <pubDate>Fri, 13 May 2022 00:00:00 +0000</pubDate>
-      <guid>https://zsylvester.github.io/presentations/beg_chronostratigraphy_2022/</guid>
+      <guid>https://zsylvester.github.io/talks/beg_chronostratigraphy_2022/</guid>
       <description>In this talk, I first want to revisit and visualize the basic ideas about how time is recorded - or not recorded - in sedimentary deposits and then show how chronostratigraphic diagrams can be used as key elements of an automated workflow for correlating geophysical well logs.</description>
     </item>
     <item>
@@ -80,9 +80,9 @@
     </item>
     <item>
       <title>Chronostratigraphic diagrams revisited: Visualization and correlation in the time domain</title>
-      <link>https://zsylvester.github.io/presentations/chronostratigraphy_liverpool_2021/</link>
+      <link>https://zsylvester.github.io/talks/chronostratigraphy_liverpool_2021/</link>
       <pubDate>Wed, 05 May 2021 00:00:00 +0000</pubDate>
-      <guid>https://zsylvester.github.io/presentations/chronostratigraphy_liverpool_2021/</guid>
+      <guid>https://zsylvester.github.io/talks/chronostratigraphy_liverpool_2021/</guid>
       <description>We use experimental data from the ‘Jurassic Tank‘ flume (St. Anthony Falls Laboratory) to create three-dimensional chronostratigraphic diagrams, compute stratigraphic completeness, and test several sequence stratigraphic concepts.</description>
     </item>
     <item>
@@ -138,9 +138,9 @@
     </item>
     <item>
       <title>meanderpy: A simple model of meandering</title>
-      <link>https://zsylvester.github.io/presentations/meanderpy_csdms_2019/</link>
+      <link>https://zsylvester.github.io/talks/meanderpy_csdms_2019/</link>
       <pubDate>Wed, 22 May 2019 00:00:00 +0000</pubDate>
-      <guid>https://zsylvester.github.io/presentations/meanderpy_csdms_2019/</guid>
+      <guid>https://zsylvester.github.io/talks/meanderpy_csdms_2019/</guid>
       <description>A talk about &amp;#39;meanderpy&amp;#39; at the 2019 CSDMS meeting</description>
     </item>
     <item>

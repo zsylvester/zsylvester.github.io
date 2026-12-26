@@ -29,9 +29,6 @@
     <loc>https://zsylvester.github.io/tags/outcrop-geology/</loc>
     <lastmod>2026-07-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://zsylvester.github.io/presentations/</loc>
-    <lastmod>2026-07-02T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://zsylvester.github.io/tags/sedimentology/</loc>
     <lastmod>2026-07-02T00:00:00+00:00</lastmod>
   </url><url>
@@ -41,10 +38,13 @@
     <loc>https://zsylvester.github.io/tags/</loc>
     <lastmod>2026-07-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://zsylvester.github.io/presentations/strange_ordinariness_gsa_2026/</loc>
+    <loc>https://zsylvester.github.io/talks/</loc>
     <lastmod>2026-07-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://zsylvester.github.io/presentations/rivers_beg_seminar_2026/</loc>
+    <loc>https://zsylvester.github.io/talks/strange_ordinariness_gsa_2026/</loc>
+    <lastmod>2026-07-02T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://zsylvester.github.io/talks/rivers_beg_seminar_2026/</loc>
     <lastmod>2026-03-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://zsylvester.github.io/tags/geomorphology/</loc>
@@ -155,7 +155,7 @@
     <loc>https://zsylvester.github.io/papers/taranaki_channels/</loc>
     <lastmod>2024-02-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://zsylvester.github.io/presentations/permafrost_polygons_2023/</loc>
+    <loc>https://zsylvester.github.io/talks/permafrost_polygons_2023/</loc>
     <lastmod>2023-11-09T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://zsylvester.github.io/tags/arctic/</loc>
@@ -170,7 +170,7 @@
     <loc>https://zsylvester.github.io/papers/chronolog/</loc>
     <lastmod>2023-05-23T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://zsylvester.github.io/presentations/beg_chronostratigraphy_2022/</loc>
+    <loc>https://zsylvester.github.io/talks/beg_chronostratigraphy_2022/</loc>
     <lastmod>2022-05-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://zsylvester.github.io/papers/channel_trajectories/</loc>
@@ -182,7 +182,7 @@
     <loc>https://zsylvester.github.io/tags/salt-tectonics/</loc>
     <lastmod>2021-08-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://zsylvester.github.io/presentations/chronostratigraphy_liverpool_2021/</loc>
+    <loc>https://zsylvester.github.io/talks/chronostratigraphy_liverpool_2021/</loc>
     <lastmod>2021-05-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://zsylvester.github.io/papers/counter_point_bars_gsa_bull/</loc>
@@ -200,7 +200,7 @@
     <loc>https://zsylvester.github.io/papers/donovan_et_al_jgr/</loc>
     <lastmod>2021-02-24T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://zsylvester.github.io/presentations/nsrg_meandering_2021/</loc>
+    <loc>https://zsylvester.github.io/talks/nsrg_meandering_2021/</loc>
     <lastmod>2021-01-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://zsylvester.github.io/papers/chile_channel/</loc>
@@ -218,7 +218,7 @@
     <loc>https://zsylvester.github.io/papers/campos_translation/</loc>
     <lastmod>2019-05-27T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://zsylvester.github.io/presentations/meanderpy_csdms_2019/</loc>
+    <loc>https://zsylvester.github.io/talks/meanderpy_csdms_2019/</loc>
     <lastmod>2024-01-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://zsylvester.github.io/papers/sed_supply_and_provenance/</loc>
