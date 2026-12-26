@@ -6,8 +6,15 @@
     <description>Recent content on Zoltán Sylvester</description>
     <generator>Hugo -- 0.148.0</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://zsylvester.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Software</title>
+      <link>https://zsylvester.github.io/software/</link>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://zsylvester.github.io/software/</guid>
+      <description>Apps and open-source Python packages for looking at grains, rivers and stratigraphy</description>
+    </item>
     <item>
       <title>Segment Every Grain: apps for Mac, iPhone and iPad</title>
       <link>https://zsylvester.github.io/segment-every-grain/</link>
